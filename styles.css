@@ -1,0 +1,203 @@
+/* 
+    @date: 2025/09/11
+    @description: Product Preview Card Component 
+*/
+
+/* imported fonts */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@layer global, theme, modules;
+@layer global {
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	body {
+		margin: 0;
+		font-family: "Montserrat", sans-serif;
+		font-size: 14px;
+		font-weight: 500;
+	}
+
+	p {
+		color: var(--text-muted);
+		line-height: 1.6;
+	}
+	main {
+		min-height: 100vh;
+		display: grid;
+		place-items: center;
+		background-color: var(--cream);
+	}
+
+	button {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 12px;
+		width: 100%;
+		background-color: var(--green-primary);
+		color: var(--white);
+		padding: var(--btn-space);
+		border-radius: calc(var(--spacing) / 2);
+		border: none;
+	}
+
+	h1,
+	h2,
+	h3 {
+		font-family: "Fraunces", sans-serif;
+		font-weight: 700;
+	}
+
+	h1 {
+		font-size: 32px;
+	}
+
+	h3 {
+		font-size: 12px;
+		color: var(--grey);
+		font-family: "Montserrat", sans-serif;
+	}
+}
+
+@layer theme {
+	:root {
+		--font-weight-bold: 700;
+		--font-weight-medium: 500;
+
+		/* colors */
+		--green-primary: hsl(158, 36%, 37%);
+		--green-dark: hsl(158, 42%, 18%);
+		--text-dark: hsl(212, 21%, 14%);
+		--text-muted: hsl(228, 12%, 48%);
+		--cream: hsl(30, 38%, 92%);
+		--white: hsl(0, 0%, 100%);
+		--spacing: 1rem;
+		--shadow: 0 20px 40px hsl(0, 0%, 0%, 0.1);
+		--btn-space: 0.8rem;
+		--grey: hsl(228, 12%, 48%);
+	}
+}
+
+@layer modules {
+	.parent {
+		display: grid;
+		grid-template-columns: 1fr;
+		background-color: var(--white);
+		max-width: 90%;
+		max-width: 375px;
+		border-radius: var(--spacing);
+		overflow: hidden;
+		place-items: center;
+		box-shadow: 0 0 6px black;
+	}
+
+	.parent img {
+		max-inline-size: 100%;
+		height: 100%;
+		object-fit: cover;
+		block-size: auto;
+		aspect-ratio: 2 /1;
+	}
+
+	button .cart-icon {
+		max-inline-size: 25px;
+		height: 25px;
+	}
+
+	.sale-price {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 12px;
+		color: var(--green-primary);
+	}
+
+	.sale-price h3 {
+		text-decoration: line-through;
+		color: var(--text-muted);
+		font-family: "Montserrat", sans-serif;
+	}
+
+	.info {
+		padding: var(--spacing);
+		margin-top: 0;
+		margin-bottom: 0;
+	}
+
+	h5 {
+		color: var(--text-muted);
+		letter-spacing: 0.5rem;
+	}
+
+	.attribution {
+		text-align: center;
+		margin-top: 1rem;
+		font-family: "Outfit", sans-serif;
+		font-weight: 400;
+		color: var(--Stone-600);
+	}
+
+	.logo {
+		width: 32px;
+		vertical-align: middle;
+		margin: 0 0.2rem;
+		background-color: var(--green-primary);
+		border-radius: 50%;
+		padding: 3px;
+	}
+
+	.attribution a {
+		font-weight: 600;
+		color: var(--Brown-800);
+		font-family: "Young serif", sans-serif;
+		text-decoration: none;
+	}
+
+	.attribution a:hover {
+		color: purple;
+	}
+
+	.attribution a:active {
+		color: orangered;
+	}
+
+	@media (min-width: 480px) {
+		.parent {
+			grid-template-columns: 1fr 1fr;
+			max-width: 600px;
+		}
+
+		.parent img {
+			height: 100%;
+		}
+		.parent img.mobile-image {
+			display: none;
+		}
+	}
+
+	@media (max-width: 480px) {
+		.parent img.desktop-image {
+			display: none;
+		}
+
+		.parent img.mobile-image {
+			display: block;
+			object-fit: cover;
+			height: auto;
+			width: 100%;
+			max-inline-size: 100%;
+			object-position: center;
+			aspect-ratio: auto;
+		}
+
+		.parent {
+			width: 100%;
+			place-items: stretch;
+		}
+	}
+}
