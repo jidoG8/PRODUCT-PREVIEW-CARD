@@ -29,12 +29,12 @@ Users should be able to:
 
 ### Screenshot
 
-![DESKTOP-VIEW](image.png)
-![MOBILE-VIEW](image-1.png)
+![DESKTOP-VIEW](image-2.png)
+![MOBILE-VIEW](image-3.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [VIEW THE SOURCE CODE](https://github.com/jidoG8/PRODUCT-PREVIEW-CARD.git)
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
 ## My process
