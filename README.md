@@ -35,7 +35,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [VIEW THE SOURCE CODE](https://github.com/jidoG8/PRODUCT-PREVIEW-CARD.git)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [VIEW A LIVE PREVIEW OF THE PROJECT](https://jidog8.github.io/PRODUCT-PREVIEW-CARD/)
 
 ## My process
 
